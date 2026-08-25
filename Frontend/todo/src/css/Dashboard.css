@@ -1,0 +1,83 @@
+.parent-dashboard{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 18% 82%;
+}
+.dashboard-header{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(37, 34, 34);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.create-task{
+    height: 40%;
+    width: 10%;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+.logout-user{
+    height: 40%;
+    width: 8%;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-right: 15px;
+}
+.dashboard-body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    color: black;
+    background-color: rgb(19, 18, 18);
+}
+.dashboard-tasks{
+    width: 80%;
+}
+.task-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: white;
+
+    min-height: 70px;
+
+    padding: 12px;
+    margin: 10px;
+
+    border-radius: 20px;
+}
+.done{
+    height: 40px;
+    width: 80px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+.task-message{
+    font-size: 23px;
+}
+.upde{
+    height: 100%;
+    width: 18%;
+}
+.task-upde{
+    height: 40px;
+    width: 90px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 5px;
+}

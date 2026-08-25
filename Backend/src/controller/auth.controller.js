@@ -65,7 +65,12 @@ async function login(req,res)
             id: valid._id
         },process.env.JWT_SECRET)
 
-        res.cookie("token",token);
+        res.cookie("token",token,{
+            httpOnly: true,
+            //In Local development.
+            secure: false,
+            sameSite: "lax"
+        });
 
         res.status(200).json({
             message:"login successful",

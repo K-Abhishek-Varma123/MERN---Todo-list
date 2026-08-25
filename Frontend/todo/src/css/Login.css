@@ -1,0 +1,39 @@
+.login-parent{
+    height: 90%;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.login-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 95%;
+    width: 80%;
+    border-radius: 10px;
+}
+.start{
+    color: white;
+    margin-bottom: 28px;
+}
+.user-input{
+    height: 15%;
+    width: 85%;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 10px;
+}
+.into{
+    height: 15%;
+    width: 30%;
+    border-radius: 25px;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px;
+    margin: 10px;
+    font-weight: bold;
+}

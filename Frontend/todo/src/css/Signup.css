@@ -1,0 +1,36 @@
+.register-parent{
+    height: 90%;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 95%;
+    width: 80%;
+    border-radius: 10px;
+}
+.register-details .user-input{
+    height: 15%;
+    width: 85%;
+    margin: 8px;
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 10px;
+}
+.sp{
+    width: 35%;
+    height: 25%;
+    border-radius: 25px;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px;
+    margin: 10px;
+    font-weight: bold;
+}
